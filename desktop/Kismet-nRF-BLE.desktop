@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Kismet (nRF52840 BLE)
+Comment=Wireless sniffer/IDS with native nRF52840 datasource support for BLE discovery and capture
+Exec=sh -c 'x-terminal-emulator -e "sudo kismet ; echo Press enter to close; read"'
+Icon=kismet
+Terminal=false
+Type=Application
+Categories=Network;Security;
+StartupNotify=true
